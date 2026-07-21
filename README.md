@@ -1,51 +1,162 @@
 <div align="center">
 
-  <!-- غلاف أنيق ومتحرك -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,10,25&height=180&section=header&text=Welcome%20to%20my%20world!%20🚀&fontSize=38&fontColor=fff&animation=twinkling" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&customColorList=6,11,20,30&text=Hi%20I'm%20Abdullah%20👋&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=40" width="100%" />
 
-  <br />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=🚀+Full+Stack+Developer;💻+Software+Engineer;🔥+Building+Modern+Web+Applications;⚡+Always+Learning+New+Technologies"/>
 
-  <!-- نص متحرك بدون أي روابط تحتية أو مشاكل تحميل -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=61DAFB&center=true&vCenter=true&width=500&height=50&lines=Full-Stack+Developer;Software+Engineer;Building+Awesome+Web+Apps;Always+Learning+new+Tech..." alt="Typing SVG" />
+<br>
 
-  <p align="center">
-    <b>مطور برمجيات يسعى دائماً لبناء حلول مبتكرة وتجارب مستخدم استثنائية.</b>
-  </p>
+<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="350"/>
 
-  <!-- عداد زوار البروفايل بتصميم أحدث -->
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=007ec6&style=flat-square" alt="Views" />
+<h2>✨ Welcome to my GitHub Profile ✨</h2>
 
-</div>
+<p>
+Passionate Full Stack Developer who loves building beautiful, fast and scalable applications.
+</p>
 
----
+<p>
+<a href="https://github.com/USERNAME">
+<img src="https://img.shields.io/github/followers/USERNAME?label=Followers&style=for-the-badge&logo=github"/>
+</a>
 
-## 💫 نبذة عني (About Me)
+<a href="https://github.com/USERNAME?tab=repositories">
+<img src="https://img.shields.io/github/stars/USERNAME?affiliations=OWNER&style=for-the-badge"/>
+</a>
 
-- 🔭 أعمل حالياً على: **تطوير تطبيقات ومشاريع مخصصة**
-- 🌱 أتعلم حالياً: **أحدث التقنيات والحلول السحابية**
-- 👯 أبحث عن التعاون في: **المشاريع مفتوحة المصدر**
-- ⚡ حقيقة طريفة: **أحول القهوة إلى كود نظيف ☕**
+<img src="https://komarev.com/ghpvc/?username=USERNAME&style=for-the-badge&color=blue"/>
 
----
-
-## 🛠️ التقنيات والأدوات (Tech Stack)
-
-<div align="center">
-
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
 
 </div>
 
 ---
 
+# 👨‍💻 About Me
+
+```yaml
+Name: Abdullah
+
+Role: Full Stack Developer
+
+Languages:
+  - JavaScript
+  - TypeScript
+  - PHP
+  - Python
+
+Frontend:
+  - HTML
+  - CSS
+  - Bootstrap
+  - Tailwind CSS
+  - React
+  - Next.js
+
+Backend:
+  - Node.js
+  - Express
+  - Laravel
+
+Database:
+  - MySQL
+  - MongoDB
+
+Tools:
+  - Git
+  - GitHub
+  - VS Code
+  - Docker
+
+Learning:
+  - AI
+  - Cloud Computing
+  - DevOps
+```
+
+---
+
+# 🚀 Tech Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,php,laravel,python,mysql,mongodb,firebase,git,github,vscode,docker,figma&perline=10"/>
+
+</p>
+
+---
+
+# 📊 GitHub Stats
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,10,25&height=80&section=footer" width="100%" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Abdallahmohamed4&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?Abdallahmohamed4=USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+# 🔥 GitHub Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Abdallahmohamed4&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+# 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Abdallahmohamed4&theme=tokyonight&no-frame=true&margin-w=10&row=2&column=4"/>
+
+</div>
+
+---
+
+# 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abdallahmohamed4&theme=tokyo-night&hide_border=true"/>
+
+</div>
+
+---
+
+# 🌐 Connect With Me
+
+<p align="center">
+
+<a href="https://linkedin.com/in/YOUR_LINK">
+<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail"/>
+</a>
+
+<a href="https://x.com/YOUR_X">
+<img src="https://img.shields.io/badge/X-black?style=for-the-badge&logo=x"/>
+</a>
+
+<a href="https://facebook.com/YOUR_FACEBOOK">
+<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook"/>
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+### 💭 Quote
+
+> "Code. Learn. Build. Repeat."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient"/>
+
 </div>
