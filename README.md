@@ -1,13 +1,13 @@
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"> أهلاً بك في ملفي الشخصي!
+# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"> Welcome to my profile!
 
 <div align="center">
 
-  <!-- غلاف علوي متحرك/مميز -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=220&section=header&text=مرحباً%20بكم%20في%20عالمي%20البرمجي&fontSize=40&animation=fadeIn&fontAlignY=38" width="100%" />
+  <!-- Animated Header Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=220&section=header&text=Welcome%20to%20My%20Coding%20World&fontSize=40&animation=fadeIn&fontAlignY=38" width="100%" />
 
   <br />
 
-  <!-- كتابة متغيرة/متحركة -->
+  <!-- Dynamic Typing SVG -->
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Software+Developer;Full-Stack+Engineer;Tech+Enthusiast;Problem+Solver" alt="Typing SVG" />
   </a>
@@ -16,19 +16,19 @@
 
 ---
 
-### 👨‍💻 نبذة عنّي
+### 👨‍💻 About Me
 
-- 💬 اسألني عن: **React, Python, Web Development**
-- ⚡ معلومة ممتعة: **لاعب hollow knight**
-- 📫 يمكنك التواصل معي عبر: **Abdallahmhmdfathy@gmail.com**
+- 💬 Ask me about: **React, Python, Web Development**
+- ⚡ Fun fact: **Hollow Knight player**
+- 📫 Reach out to me at: **Abdallahmhmdfathy@gmail.com**
 
 ---
 
-### 🛠️ المهارات والتقنيات
+### 🛠️ Skills & Technologies
 
 <div align="center">
 
-  <!-- يمكنك إضافة أو تغيير التقنيات بسهولة -->
+  <!-- You can easily add or change technologies -->
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -43,29 +43,22 @@
 
 ---
 
-### 📊 إحصائيات GitHub الخاصة بي
+### 📊 My GitHub Stats
 
 <div align="center">
 
-
-  <!-- بطاقة الأيام المتتالية (Streak) -->
+  <!-- Streak Stats Card -->
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Abdallahmohamed4&theme=tokyonight" />
 
 </div>
 
 ---
 
-### 🌐 تواصل معي
+### 🌐 Connect with Me
 
 <div align="center">
 
-  <a href="https://linkedin.com/in/your-linkedin" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://twitter.com/your-twitter" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
-  </a>
-  <a href="mailto:your-email@example.com">
+  <a href="mailto:Abdallahmhmdfathy@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 
@@ -74,5 +67,5 @@
 <br />
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Abdallahmohamed4&color=blueviolet&style=flat-square&label=عدد+زوار+الملف" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Abdallahmohamed4&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile Views" />
 </div>
